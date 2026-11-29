@@ -30,10 +30,11 @@ public class QuestManager
             return;
         }
 
+        Console.WriteLine("The goals are:");
         for (int i = 0; i < _goals.Count; i++)
         {
-            Console.WriteLine($"{i + 1}. {_goals[i].Name}");
-        Console.WriteLine($"{i + 1}. {_goals[i].Name}");}
+            Console.WriteLine($"{i + 1}. {_goals[i].GetName()}");
+        }
 
         Console.Write("Which goal did you accomplish? ");
         if (!int.TryParse(Console.ReadLine(), out int selection) ||
