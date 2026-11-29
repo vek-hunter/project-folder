@@ -30,7 +30,7 @@ public class QuestManager
             return;
         }
 
-        Console.WriteLine("The goals are:");
+        Console.WriteLine($"{i + 1}. {_goals[i].Name}");
         for (int i = 0; i < _goals.Count; i++)
         {
             Console.WriteLine($"{i + 1}. {_goals[i].Name}");
